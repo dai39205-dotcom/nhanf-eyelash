@@ -1,0 +1,47 @@
+# >>> SỬA 3 DÒNG DƯỚI: repo GitHub của bạn, nhánh chính, và địa chỉ web trên Vercel <<<
+backend:
+  name: github
+  repo: TEN-GITHUB/TEN-REPO
+  branch: main
+  base_url: https://TEN-MIEN.vercel.app
+  auth_endpoint: api/auth
+locale: vi
+media_folder: images/uploads
+public_folder: /images/uploads
+collections:
+  - name: site
+    label: Nội dung website
+    files:
+      - name: data
+        label: Ảnh, dịch vụ, thư viện, đánh giá
+        file: content/data.json
+        format: json
+        fields:
+          - { label: "Ảnh banner chính (trang đầu)", name: hero, widget: image, required: false }
+          - { label: "Ảnh banner phụ (nhỏ, chồng lên)", name: hero2, widget: image, required: false }
+          - { label: "Ảnh phần giới thiệu", name: about, widget: image, required: false }
+          - label: "Dịch vụ"
+            name: services
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { label: "Tên dịch vụ", name: name, widget: string }
+              - { label: "Mô tả ngắn", name: desc, widget: text }
+              - { label: "Giá (để trống sẽ hiện: Liên hệ tư vấn)", name: price, widget: string, required: false }
+              - { label: "Ảnh dịch vụ", name: image, widget: image, required: false }
+          - label: "Thư viện mẫu mi"
+            name: gallery
+            widget: list
+            summary: "{{fields.type}} – {{fields.alt}}"
+            fields:
+              - { label: "Ảnh", name: image, widget: image }
+              - { label: "Kiểu mi", name: type, widget: select, options: ["Classic", "Volume", "Thiên thần", "Thiết kế"] }
+              - { label: "Dạng ảnh", name: ratio, widget: select, default: tall, options: [{ label: "Ảnh dọc", value: tall }, { label: "Ảnh vuông", value: sq }] }
+              - { label: "Mô tả ảnh (cho Google)", name: alt, widget: string, required: false }
+          - label: "Đánh giá khách hàng (chỉ nhập đánh giá thật)"
+            name: reviews
+            widget: list
+            required: false
+            fields:
+              - { label: "Tên khách", name: name, widget: string }
+              - { label: "Nội dung", name: text, widget: text }
