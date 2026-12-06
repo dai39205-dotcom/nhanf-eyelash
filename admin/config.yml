@@ -1,9 +1,9 @@
 # >>> SỬA 3 DÒNG DƯỚI: repo GitHub của bạn, nhánh chính, và địa chỉ web trên Vercel <<<
 backend:
   name: github
-  repo: TEN-GITHUB/TEN-REPO
+  repo: dai39205-dotcom/nhanf-eyelash
   branch: main
-  base_url: https://TEN-MIEN.vercel.app
+  base_url: https://nhanf-eyelash.vercel.app
   auth_endpoint: api/auth
 locale: vi
 media_folder: images/uploads
