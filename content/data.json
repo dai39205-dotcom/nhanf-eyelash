@@ -4,28 +4,28 @@
   "about": "",
   "services": [
     {
-      "name": "Nối mi Classic",
+      "name": "Nối Mi Classic",
       "desc": "Một sợi mi giả trên một sợi mi thật, hàng mi gọn, đều và thanh lịch.",
       "price": "",
       "image": ""
     },
     {
-      "name": "Nối mi Volume",
+      "name": "Nối Mi Thiết Kế",
       "desc": "Chùm mi mảnh trên mỗi sợi mi thật, hàng mi dày và mềm hơn.",
       "price": "",
-      "image": ""
+      "image": "/images/uploads/nhàn1.png"
     },
     {
-      "name": "Nối mi thiên thần",
+      "name": "Nối Mi Douyin",
       "desc": "Kiểu mi nhẹ, cong mềm, cho ánh nhìn dịu và trong.",
       "price": "",
-      "image": ""
+      "image": "/images/uploads/img_9394.jpg"
     },
     {
-      "name": "Nối mi thiết kế",
+      "name": "Nối Mi Nâu",
       "desc": "Độ dài và độ cong được chọn riêng cho từng dáng mắt.",
       "price": "",
-      "image": ""
+      "image": "/images/uploads/img_9393.jpg"
     },
     {
       "name": "Nối mi tự nhiên",
