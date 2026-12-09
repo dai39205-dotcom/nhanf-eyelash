@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "NHANF eyelash – Nối mi đẹp, nối mi tự nhiên",
+    "description": "NHANF eyelash: nối mi đẹp, nối mi tự nhiên, Classic, Volume, thiết kế theo dáng mắt. Tư vấn chăm sóc mi và đặt lịch nhanh qua điện thoại hoặc Facebook."
+  },
+  "contact": {
+    "phone": "0328 790 702",
+    "facebook": "https://web.facebook.com/nhan.ha.thi.2024",
+    "map": "https://maps.app.goo.gl/x6sScMXGcAuGeXjv7",
+    "zalo": "",
+    "address": "",
+    "hours": ""
+  },
+  "hero": {
+    "eyebrow": "NHANF EYELASH",
+    "title": "Beauty in every detail",
+    "quote": "Đánh thức vẻ đẹp tự nhiên từ ánh nhìn.",
+    "sub": "Mỗi ánh nhìn đều có nét cuốn hút riêng. NHANF chăm chút từng sợi mi để tôn lên vẻ đẹp tự nhiên và phong cách của bạn.",
+    "btn1": "Khám phá dịch vụ",
+    "btn2": "Đặt lịch ngay",
+    "tag": "Lash studio · Beauty editorial"
+  },
+  "about": {
+    "eyebrow": "THE ART OF BEAUTY",
+    "title": "Vẻ đẹp bắt đầu từ những điều tinh tế nhất.",
+    "p1": "NHANF eyelash là nơi nối mi và chăm sóc mi, theo đuổi vẻ đẹp nhẹ nhàng, thanh lịch và đúng với gương mặt của từng người.",
+    "p2": "Mỗi bộ mi được làm tỉ mỉ từng sợi, cân nhắc dáng mắt, phong cách cá nhân và mong muốn của bạn. Bạn được tư vấn rõ ràng trước khi bắt đầu, để chọn kiểu mi thật sự hợp."
+  },
+  "services": {
+    "eyebrow": "SIGNATURE SERVICES",
+    "title": "Dịch vụ nối mi",
+    "lead": "Chưa biết chọn kiểu nào, hãy nhắn hoặc gọi để được tư vấn theo dáng mắt."
+  },
+  "why": {
+    "eyebrow": "WHY CHOOSE NHANF",
+    "title": "Vì sao chọn NHANF",
+    "items": [
+      {
+        "title": "Hợp với dáng mắt",
+        "text": "Tư vấn kiểu mi phù hợp với từng dáng mắt."
+      },
+      {
+        "title": "Tỉ mỉ từng chi tiết",
+        "text": "Làm chậm và kỹ để hàng mi đều, gọn và thoải mái."
+      },
+      {
+        "title": "Tự nhiên, thanh lịch",
+        "text": "Ưu tiên vẻ đẹp nhẹ nhàng, nhìn vào là thấy mắt sáng hơn."
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "THE GALLERY",
+    "title": "Thư viện mẫu mi",
+    "lead": "Bấm vào ảnh để xem lớn."
+  },
+  "care": {
+    "eyebrow": "THE LASH CARE JOURNAL",
+    "title": "Bí quyết để hàng mi luôn đẹp và khỏe",
+    "note": "Thông tin mang tính tham khảo chung. Mỗi người có cơ địa khác nhau, hãy hỏi thợ nối mi và đi khám nếu mắt có dấu hiệu bất thường.",
+    "groups": [
+      {
+        "title": "First time lashes",
+        "articles": [
+          {
+            "title": "Nối mi là gì?",
+            "text": "Là gắn từng sợi mi giả lên từng sợi mi thật bằng keo chuyên dụng, giúp hàng mi trông dài, dày và cong hơn.",
+            "image": "",
+            "featured": false
+          },
+          {
+            "title": "Nối mi có ảnh hưởng đến mi thật không?",
+            "text": "Nếu mi nhẹ, gắn đúng kỹ thuật và tháo đúng cách thì thường ít ảnh hưởng. Mi quá nặng hoặc tự giật mi có thể làm mi thật yếu đi.",
+            "image": "",
+            "featured": true
+          },
+          {
+            "title": "Người mới nên chọn kiểu mi nào?",
+            "text": "Kiểu nhẹ và tự nhiên như Classic dễ làm quen nhất. Khi quen rồi, bạn có thể tăng dần độ dày.",
+            "image": "",
+            "featured": true
+          },
+          {
+            "title": "Chọn kiểu mi theo dáng mắt",
+            "text": "Mi dài dần về đuôi thường làm mắt trông dài hơn, mi đều thì gọn và nhẹ. Thợ sẽ nhìn trực tiếp để gợi ý kiểu hợp nhất.",
+            "image": "",
+            "featured": true
+          },
+          {
+            "title": "Cần chuẩn bị gì trước khi nối mi?",
+            "text": "Đến với mắt sạch, không trang điểm mắt. Hãy báo trước nếu bạn đang đau mắt, hay bị dị ứng keo hoặc mỹ phẩm.",
+            "image": "",
+            "featured": false
+          },
+          {
+            "title": "Lưu ý khi lần đầu nối mi",
+            "text": "Buổi làm thường mất khoảng 1–2 tiếng, bạn nhắm mắt thả lỏng. Nếu thấy cộm, cay hoặc khó chịu, hãy nói ngay với thợ.",
+            "image": "",
+            "featured": true
+          },
+          {
+            "title": "Bao lâu nên dặm mi một lần?",
+            "text": "Thường khoảng 2–3 tuần một lần, tùy tốc độ rụng của mi thật và cách bạn chăm sóc.",
+            "image": "",
+            "featured": false
+          }
+        ]
+      },
+      {
+        "title": "Aftercare guide",
+        "articles": [
+          {
+            "title": "Những điều cần tránh sau khi nối mi",
+            "text": "Làm theo hướng dẫn của thợ về thời gian giữ mi khô sau khi nối. Tránh dụi mắt, kẹp mi, hơi nóng mạnh và tẩy trang có dầu quanh mắt.",
+            "image": "",
+            "featured": true
+          },
+          {
+            "title": "Rửa mặt và vệ sinh mi đúng cách",
+            "text": "Dùng sữa rửa mặt không dầu, rửa nhẹ nhàng, thấm khô bằng khăn sạch. Không chà mạnh vùng mắt.",
+            "image": "",
+            "featured": true
+          },
+          {
+            "title": "Cách chải mi mỗi ngày",
+            "text": "Dùng cọ chải mi sạch, chải nhẹ từ giữa ra đuôi mi để hàng mi đều và không rối.",
+            "image": "",
+            "featured": true
+          },
+          {
+            "title": "Có nên dùng mascara khi đã nối mi?",
+            "text": "Thường không cần, và nên tránh vì khó tẩy, dễ làm mi dính và có thể làm keo yếu đi.",
+            "image": "",
+            "featured": false
+          },
+          {
+            "title": "Cách giữ mi bền và đẹp lâu hơn",
+            "text": "Giữ mi sạch, chải mi đều, tránh nằm úp mặt khi ngủ và đi dặm mi đúng hẹn. Độ bền còn tùy từng người.",
+            "image": "",
+            "featured": true
+          },
+          {
+            "title": "Thói quen khiến mi nhanh rụng",
+            "text": "Dụi mắt, giật mi, dùng tẩy trang có dầu, nằm úp mặt và không vệ sinh mi thường xuyên.",
+            "image": "",
+            "featured": false
+          },
+          {
+            "title": "Khi nào cần tháo hoặc dặm mi?",
+            "text": "Khi mi thưa, lệch, vênh hoặc mi thật mọc dài đẩy mi giả lên cao. Hãy đến tiệm để tháo, đừng tự giật.",
+            "image": "",
+            "featured": true
+          },
+          {
+            "title": "Mắt khó chịu sau khi nối mi",
+            "text": "Nếu thấy cộm, đỏ hoặc ngứa, hãy liên hệ tiệm để kiểm tra. Nếu mắt đau, sưng nhiều hoặc nhìn mờ, hãy đi khám bác sĩ ngay.",
+            "image": "",
+            "featured": false
+          }
+        ]
+      }
+    ]
+  },
+  "reviews": {
+    "title": "Khách hàng nói gì"
+  },
+  "book": {
+    "eyebrow": "BOOK AN APPOINTMENT",
+    "title": "Đặt lịch làm mi",
+    "lead": "Điền thông tin, bấm gửi yêu cầu rồi gửi nội dung cho tiệm qua tin nhắn hoặc Facebook. Lịch chỉ được xác nhận sau khi NHANF eyelash phản hồi.",
+    "call": "Hoặc gọi trực tiếp:"
+  },
+  "footer": {
+    "tagline": "Beauty in every detail.",
+    "copy": "© NHANF eyelash"
+  }
+}

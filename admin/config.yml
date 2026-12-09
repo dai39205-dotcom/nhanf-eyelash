@@ -1,4 +1,3 @@
-# >>> SỬA 3 DÒNG DƯỚI: repo GitHub của bạn, nhánh chính, và địa chỉ web trên Vercel <<<
 backend:
   name: github
   repo: dai39205-dotcom/nhanf-eyelash
@@ -13,7 +12,7 @@ collections:
     label: Nội dung website
     files:
       - name: data
-        label: Ảnh, dịch vụ, thư viện, đánh giá
+        label: 1. Ảnh, dịch vụ, thư viện, đánh giá
         file: content/data.json
         format: json
         fields:
@@ -35,7 +34,7 @@ collections:
             summary: "{{fields.type}} – {{fields.alt}}"
             fields:
               - { label: "Ảnh", name: image, widget: image }
-              - { label: "Kiểu mi", name: type, widget: select, options: ["Classic", "Volume", "Thiên thần", "Thiết kế"] }
+              - { label: "Kiểu mi (gõ tên bất kỳ, ví dụ Classic, Volume, Hybrid. Ảnh cùng tên sẽ gom thành 1 nhóm lọc)", name: type, widget: string }
               - { label: "Dạng ảnh", name: ratio, widget: select, default: tall, options: [{ label: "Ảnh dọc", value: tall }, { label: "Ảnh vuông", value: sq }] }
               - { label: "Mô tả ảnh (cho Google)", name: alt, widget: string, required: false }
           - label: "Đánh giá khách hàng (chỉ nhập đánh giá thật)"
@@ -45,3 +44,111 @@ collections:
             fields:
               - { label: "Tên khách", name: name, widget: string }
               - { label: "Nội dung", name: text, widget: text }
+      - name: site
+        label: 2. Chữ trên web, liên hệ, bài chăm sóc mi
+        file: content/site.json
+        format: json
+        fields:
+          - label: "Liên hệ (đổi ở đây là đổi toàn bộ web)"
+            name: contact
+            widget: object
+            fields:
+              - { label: "Số điện thoại", name: phone, widget: string, required: false }
+              - { label: "Link Facebook", name: facebook, widget: string, required: false }
+              - { label: "Link Google Maps (nút Chỉ đường)", name: map, widget: string, required: false }
+              - { label: "Zalo (số điện thoại hoặc link; để trống sẽ ẩn nút)", name: zalo, widget: string, required: false }
+              - { label: "Địa chỉ (để trống sẽ ẩn)", name: address, widget: string, required: false }
+              - { label: "Giờ mở cửa (để trống sẽ ẩn)", name: hours, widget: string, required: false }
+          - label: "Trang chủ (phần đầu)"
+            name: hero
+            widget: object
+            fields:
+              - { label: "Chữ nhỏ phía trên", name: eyebrow, widget: string, required: false }
+              - { label: "Tiêu đề lớn", name: title, widget: string, required: false }
+              - { label: "Câu nghiêng", name: quote, widget: string, required: false }
+              - { label: "Đoạn mô tả", name: sub, widget: text, required: false }
+              - { label: "Nút 1", name: btn1, widget: string, required: false }
+              - { label: "Nút 2", name: btn2, widget: string, required: false }
+              - { label: "Chữ dọc cạnh ảnh", name: tag, widget: string, required: false }
+          - label: "Giới thiệu"
+            name: about
+            widget: object
+            fields:
+              - { label: "Chữ nhỏ phía trên", name: eyebrow, widget: string, required: false }
+              - { label: "Tiêu đề", name: title, widget: string, required: false }
+              - { label: "Đoạn 1", name: p1, widget: text, required: false }
+              - { label: "Đoạn 2 (xóa trống sẽ ẩn)", name: p2, widget: text, required: false }
+          - label: "Dịch vụ (tiêu đề phần)"
+            name: services
+            widget: object
+            fields:
+              - { label: "Chữ nhỏ phía trên", name: eyebrow, widget: string, required: false }
+              - { label: "Tiêu đề", name: title, widget: string, required: false }
+              - { label: "Câu mô tả", name: lead, widget: text, required: false }
+          - label: "Vì sao chọn NHANF"
+            name: why
+            widget: object
+            fields:
+              - { label: "Chữ nhỏ phía trên", name: eyebrow, widget: string, required: false }
+              - { label: "Tiêu đề", name: title, widget: string, required: false }
+              - label: "Các ý (thêm, xóa, kéo đổi thứ tự được)"
+                name: items
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Tiêu đề ý", name: title, widget: string }
+                  - { label: "Mô tả", name: text, widget: text, required: false }
+          - label: "Thư viện (tiêu đề phần)"
+            name: gallery
+            widget: object
+            fields:
+              - { label: "Chữ nhỏ phía trên", name: eyebrow, widget: string, required: false }
+              - { label: "Tiêu đề", name: title, widget: string, required: false }
+              - { label: "Câu mô tả", name: lead, widget: text, required: false }
+          - label: "Chăm sóc mi (bài viết)"
+            name: care
+            widget: object
+            fields:
+              - { label: "Chữ nhỏ phía trên", name: eyebrow, widget: string, required: false }
+              - { label: "Tiêu đề", name: title, widget: string, required: false }
+              - { label: "Lưu ý cuối phần", name: note, widget: text, required: false }
+              - label: "Các nhóm bài (thêm, xóa, kéo đổi thứ tự được)"
+                name: groups
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Tên nhóm", name: title, widget: string }
+                  - label: "Các bài trong nhóm"
+                    name: articles
+                    widget: list
+                    summary: "{{fields.title}}"
+                    fields:
+                      - { label: "Tiêu đề bài", name: title, widget: string }
+                      - { label: "Nội dung (xuống dòng để tách đoạn)", name: text, widget: text }
+                      - { label: "Ảnh bài viết", name: image, widget: image, required: false }
+                      - { label: "Hiện thành thẻ lớn có ảnh (tắt = hiện trong danh sách câu hỏi)", name: featured, widget: boolean, default: false, required: false }
+          - label: "Khách hàng nói gì (tiêu đề phần)"
+            name: reviews
+            widget: object
+            fields:
+              - { label: "Tiêu đề", name: title, widget: string, required: false }
+          - label: "Đặt lịch"
+            name: book
+            widget: object
+            fields:
+              - { label: "Chữ nhỏ phía trên", name: eyebrow, widget: string, required: false }
+              - { label: "Tiêu đề", name: title, widget: string, required: false }
+              - { label: "Đoạn mô tả", name: lead, widget: text, required: false }
+              - { label: "Câu mời gọi điện", name: call, widget: string, required: false }
+          - label: "Chân trang"
+            name: footer
+            widget: object
+            fields:
+              - { label: "Câu dưới logo", name: tagline, widget: string, required: false }
+              - { label: "Dòng bản quyền", name: copy, widget: string, required: false }
+          - label: "Tiêu đề tab trình duyệt và mô tả Google"
+            name: meta
+            widget: object
+            fields:
+              - { label: "Tiêu đề tab", name: title, widget: string, required: false }
+              - { label: "Mô tả (hiện dưới tên web trên Google)", name: description, widget: text, required: false }

@@ -15,6 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<style>[hidden]{display:none!important}</style>
 </head>
 <body>
 <header>
@@ -31,60 +32,57 @@
 <main id="trang-chu">
   <div class="heroW"><div class="wrap hero">
     <div class="htxt">
-      <p class="eyebrow">NHANF EYELASH</p>
-      <h1>Beauty in every detail</h1>
-      <p class="quote">Đánh thức vẻ đẹp tự nhiên từ ánh nhìn.</p>
-      <p class="sub">Mỗi ánh nhìn đều có nét cuốn hút riêng. NHANF chăm chút từng sợi mi để tôn lên vẻ đẹp tự nhiên và phong cách của bạn.</p>
-      <div class="row"><a class="btn" href="#dich-vu">Khám phá dịch vụ</a><a class="btn line" href="#dat-lich">Đặt lịch ngay</a></div>
+      <p class="eyebrow" data-t="hero.eyebrow">NHANF EYELASH</p>
+      <h1 data-t="hero.title">Beauty in every detail</h1>
+      <p class="quote" data-t="hero.quote">Đánh thức vẻ đẹp tự nhiên từ ánh nhìn.</p>
+      <p class="sub" data-t="hero.sub">Mỗi ánh nhìn đều có nét cuốn hút riêng. NHANF chăm chút từng sợi mi để tôn lên vẻ đẹp tự nhiên và phong cách của bạn.</p>
+      <div class="row"><a class="btn" href="#dich-vu" data-t="hero.btn1">Khám phá dịch vụ</a><a class="btn line" href="#dat-lich" data-t="hero.btn2">Đặt lịch ngay</a></div>
     </div>
-    <div class="himg"><div id="h1"></div><div id="h2" class="h2"></div><span class="mag">Lash studio · Beauty editorial</span></div>
+    <div class="himg"><div id="h1"></div><div id="h2" class="h2"></div><span class="mag" data-t="hero.tag">Lash studio · Beauty editorial</span></div>
   </div></div>
 
   <section id="gioi-thieu" class="alt"><div class="wrap about">
     <div id="ab" class="rv"></div>
     <div class="rv">
-      <p class="eyebrow">THE ART OF BEAUTY</p>
-      <h2>Vẻ đẹp bắt đầu từ những điều tinh tế nhất.</h2>
-      <p>NHANF eyelash là nơi nối mi và chăm sóc mi, theo đuổi vẻ đẹp nhẹ nhàng, thanh lịch và đúng với gương mặt của từng người.</p>
-      <p>Mỗi bộ mi được làm tỉ mỉ từng sợi, cân nhắc dáng mắt, phong cách cá nhân và mong muốn của bạn. Bạn được tư vấn rõ ràng trước khi bắt đầu, để chọn kiểu mi thật sự hợp.</p>
+      <p class="eyebrow" data-t="about.eyebrow">THE ART OF BEAUTY</p>
+      <h2 data-t="about.title">Vẻ đẹp bắt đầu từ những điều tinh tế nhất.</h2>
+      <p data-t="about.p1">NHANF eyelash là nơi nối mi và chăm sóc mi, theo đuổi vẻ đẹp nhẹ nhàng, thanh lịch và đúng với gương mặt của từng người.</p>
+      <p data-t="about.p2">Mỗi bộ mi được làm tỉ mỉ từng sợi, cân nhắc dáng mắt, phong cách cá nhân và mong muốn của bạn. Bạn được tư vấn rõ ràng trước khi bắt đầu, để chọn kiểu mi thật sự hợp.</p>
     </div>
   </div></section>
 
   <section id="dich-vu"><div class="wrap">
-    <p class="eyebrow">SIGNATURE SERVICES</p><h2>Dịch vụ nối mi</h2>
-    <p class="lead">Chưa biết chọn kiểu nào, hãy nhắn hoặc gọi để được tư vấn theo dáng mắt.</p>
+    <p class="eyebrow" data-t="services.eyebrow">SIGNATURE SERVICES</p><h2 data-t="services.title">Dịch vụ nối mi</h2>
+    <p class="lead" data-t="services.lead">Chưa biết chọn kiểu nào, hãy nhắn hoặc gọi để được tư vấn theo dáng mắt.</p>
     <div class="cards" id="services"></div>
   </div></section>
 
   <section id="vi-sao" class="alt"><div class="wrap">
-    <p class="eyebrow">WHY CHOOSE NHANF</p><h2>Vì sao chọn NHANF</h2>
-    <div class="why">
-      <div class="rv"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><path d="M24 12v24M12 24h24"/></svg><h3>Hợp với dáng mắt</h3><p>Tư vấn kiểu mi phù hợp với từng dáng mắt.</p></div>
-      <div class="rv"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 8l4 12 12 4-12 4-4 12-4-12-12-4 12-4z"/></svg><h3>Tỉ mỉ từng chi tiết</h3><p>Làm chậm và kỹ để hàng mi đều, gọn và thoải mái.</p></div>
-      <div class="rv"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 38C10 20 22 10 38 10c0 16-10 28-28 28zM10 38l16-16"/></svg><h3>Tự nhiên, thanh lịch</h3><p>Ưu tiên vẻ đẹp nhẹ nhàng, nhìn vào là thấy mắt sáng hơn.</p></div>
-    </div>
+    <p class="eyebrow" data-t="why.eyebrow">WHY CHOOSE NHANF</p><h2 data-t="why.title">Vì sao chọn NHANF</h2>
+    <div class="why" id="why"></div>
   </div></section>
 
   <section id="thu-vien"><div class="wrap">
-    <p class="eyebrow">THE GALLERY</p><h2>Thư viện mẫu mi</h2>
-    <p class="lead">Bấm vào ảnh để xem lớn. Các khung ghi "Ảnh minh họa" sẽ được thay bằng ảnh thực tế của tiệm.</p>
+    <p class="eyebrow" data-t="gallery.eyebrow">THE GALLERY</p><h2 data-t="gallery.title">Thư viện mẫu mi</h2>
+    <p class="lead" data-t="gallery.lead">Bấm vào ảnh để xem lớn.</p>
     <div class="chips" id="chips"></div>
     <div class="masonry" id="gallery"></div>
   </div></section>
 
   <section id="cham-soc-mi" class="alt"><div class="wrap">
-    <p class="eyebrow">THE LASH CARE JOURNAL</p><h2>Bí quyết để hàng mi luôn đẹp và khỏe</h2>
+    <p class="eyebrow" data-t="care.eyebrow">THE LASH CARE JOURNAL</p><h2 data-t="care.title">Bí quyết để hàng mi luôn đẹp và khỏe</h2>
     <div id="journal"></div>
+    <p class="note" data-t="care.note" style="margin-top:28px"></p>
   </div></section>
 
-  <section id="reviews" hidden><div class="wrap"><h2>Khách hàng nói gì</h2><div class="cards" id="revlist"></div></div></section>
+  <section id="reviews" hidden><div class="wrap"><h2 data-t="reviews.title">Khách hàng nói gì</h2><div class="cards" id="revlist"></div></div></section>
 
   <section id="dat-lich"><div class="wrap book">
     <div class="rv">
-      <p class="eyebrow">BOOK AN APPOINTMENT</p>
-      <h2>Đặt lịch làm mi</h2>
-      <p class="lead">Điền thông tin, bấm gửi yêu cầu rồi gửi nội dung cho tiệm qua tin nhắn hoặc Facebook. Lịch chỉ được xác nhận sau khi NHANF eyelash phản hồi.</p>
-      <p class="lead">Hoặc gọi trực tiếp: <a class="tel" href="tel:0328790702">0328 790 702</a></p>
+      <p class="eyebrow" data-t="book.eyebrow">BOOK AN APPOINTMENT</p>
+      <h2 data-t="book.title">Đặt lịch làm mi</h2>
+      <p class="lead" data-t="book.lead">Điền thông tin, bấm gửi yêu cầu rồi gửi nội dung cho tiệm qua tin nhắn hoặc Facebook. Lịch chỉ được xác nhận sau khi NHANF eyelash phản hồi.</p>
+      <p class="lead"><span data-t="book.call">Hoặc gọi trực tiếp:</span> <a class="tel" data-link="tel" data-t="contact.phone" href="tel:0328790702">0328 790 702</a></p>
     </div>
     <div class="rv">
       <div class="f">
@@ -102,8 +100,9 @@
         <div class="row">
           <button class="btn sm" id="copy" type="button">Sao chép nội dung</button>
           <a class="btn sm line" id="sms" href="#">Gửi tin nhắn</a>
-          <a class="btn sm line" href="https://web.facebook.com/nhan.ha.thi.2024" target="_blank" rel="noopener">Nhắn Facebook</a>
-          <a class="btn sm line" href="tel:0328790702">Gọi xác nhận</a>
+          <a class="btn sm line" data-link="fb" href="https://web.facebook.com/nhan.ha.thi.2024" target="_blank" rel="noopener">Nhắn Facebook</a>
+          <a class="btn sm line" data-link="zalo" href="#" target="_blank" rel="noopener" hidden>Nhắn Zalo</a>
+          <a class="btn sm line" data-link="tel" href="tel:0328790702">Gọi xác nhận</a>
         </div>
         <p class="note" id="copied"></p>
       </div>
@@ -112,22 +111,25 @@
 
   <section id="lien-he" class="alt"><div class="wrap contact rv">
     <a class="logo" href="#trang-chu"><b>NHANF</b><span>eyelash</span></a>
-    <p><a class="tel" href="tel:0328790702">0328 790 702</a></p>
-    <div class="row"><a class="btn" href="tel:0328790702">Gọi ngay</a><a class="btn line" href="https://maps.app.goo.gl/x6sScMXGcAuGeXjv7" target="_blank" rel="noopener">Chỉ đường</a><a class="btn line" href="https://web.facebook.com/nhan.ha.thi.2024" target="_blank" rel="noopener">Facebook</a></div>
+    <p><a class="tel" data-link="tel" data-t="contact.phone" href="tel:0328790702">0328 790 702</a></p>
+    <p data-t="contact.address" hidden></p>
+    <p data-t="contact.hours" hidden></p>
+    <div class="row"><a class="btn" data-link="tel" href="tel:0328790702">Gọi ngay</a><a class="btn line" data-link="map" href="https://maps.app.goo.gl/x6sScMXGcAuGeXjv7" target="_blank" rel="noopener">Chỉ đường</a><a class="btn line" data-link="fb" href="https://web.facebook.com/nhan.ha.thi.2024" target="_blank" rel="noopener">Facebook</a><a class="btn line" data-link="zalo" href="#" target="_blank" rel="noopener" hidden>Zalo</a></div>
   </div></section>
 </main>
 
 <footer><div class="wrap foot">
-  <div><a class="logo" href="#trang-chu"><b>NHANF</b><span>eyelash</span></a><p>Beauty in every detail.</p></div>
+  <div><a class="logo" href="#trang-chu"><b>NHANF</b><span>eyelash</span></a><p data-t="footer.tagline">Beauty in every detail.</p></div>
   <div class="fl"><a href="#gioi-thieu">Giới thiệu</a><a href="#dich-vu">Dịch vụ</a><a href="#thu-vien">Thư viện</a><a href="#cham-soc-mi">Chăm sóc mi</a><a href="#dat-lich">Đặt lịch</a></div>
-  <div><a href="tel:0328790702">0328 790 702</a><br><a href="https://web.facebook.com/nhan.ha.thi.2024" target="_blank" rel="noopener">Facebook</a></div>
-</div><p class="copy">© NHANF eyelash</p></footer>
+  <div><a data-link="tel" data-t="contact.phone" href="tel:0328790702">0328 790 702</a><br><a data-link="fb" href="https://web.facebook.com/nhan.ha.thi.2024" target="_blank" rel="noopener">Facebook</a></div>
+</div><p class="copy" data-t="footer.copy">© NHANF eyelash</p></footer>
 
-<div class="float"><a class="btn" href="#dat-lich">Đặt lịch</a><a class="btn line" href="tel:0328790702">Gọi ngay</a></div>
+<div class="float"><a class="btn" href="#dat-lich">Đặt lịch</a><a class="btn line" data-link="tel" href="tel:0328790702">Gọi ngay</a></div>
 <dialog id="dlg"><div id="dlgbody"></div><button class="btn sm" id="dlgx" type="button">Đóng</button></dialog>
 
 <script src="js/content.js"></script>
 <script src="js/care.js"></script>
+<script src="js/site.js"></script>
 <script src="js/loader.js"></script>
 </body>
 </html>

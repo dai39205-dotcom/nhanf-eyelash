@@ -10,7 +10,7 @@
   var dv=$("fd").value?$("fd").value.split("-").reverse().join("/"):"Chưa chọn";
   var txt="Đặt lịch NHANF eyelash\nHọ tên: "+n+"\nSĐT: "+p+"\nDịch vụ: "+s.value+"\nNgày: "+dv+"\nGiờ: "+($("ft").value||"Chưa chọn")+"\nGhi chú: "+($("fnote").value.trim()||"Không");
   $("msg").value=txt;$("out").style.display="block";$("copied").textContent="";
-  $("sms").href="sms:0328790702?&body="+encodeURIComponent(txt);
+  $("sms").href="sms:"+PH+"?&body="+encodeURIComponent(txt);
   $("out").scrollIntoView({block:"nearest"});
  };
  $("copy").onclick=function(){
