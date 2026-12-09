@@ -1,8 +1,4 @@
 {
-  "meta": {
-    "title": "NHANF eyelash – Nối mi đẹp, nối mi tự nhiên",
-    "description": "NHANF eyelash: nối mi đẹp, nối mi tự nhiên, Classic, Volume, thiết kế theo dáng mắt. Tư vấn chăm sóc mi và đặt lịch nhanh qua điện thoại hoặc Facebook."
-  },
   "contact": {
     "phone": "0328 790 702",
     "facebook": "https://web.facebook.com/nhan.ha.thi.2024",
@@ -72,7 +68,7 @@
             "title": "Nối mi có ảnh hưởng đến mi thật không?",
             "text": "Nếu mi nhẹ, gắn đúng kỹ thuật và tháo đúng cách thì thường ít ảnh hưởng. Mi quá nặng hoặc tự giật mi có thể làm mi thật yếu đi.",
             "image": "",
-            "featured": true
+            "featured": false
           },
           {
             "title": "Người mới nên chọn kiểu mi nào?",
@@ -173,5 +169,9 @@
   "footer": {
     "tagline": "Beauty in every detail.",
     "copy": "© NHANF eyelash"
+  },
+  "meta": {
+    "title": "NHANF eyelash – Nối mi đẹp, nối mi tự nhiên",
+    "description": "NHANF eyelash: nối mi đẹp, nối mi tự nhiên, Classic, Volume, thiết kế theo dáng mắt. Tư vấn chăm sóc mi và đặt lịch nhanh qua điện thoại hoặc Facebook."
   }
 }
