@@ -66,37 +66,37 @@
           },
           {
             "title": "Nối mi có ảnh hưởng đến mi thật không?",
-            "text": "Nếu mi nhẹ, gắn đúng kỹ thuật và tháo đúng cách thì thường ít ảnh hưởng. Mi quá nặng hoặc tự giật mi có thể làm mi thật yếu đi.",
+            "text": "Nếu mi nhẹ, gắn đúng kỹ thuật và tháo đúng cách thì thường ít ảnh hưởng. Mi quá nặng hoặc tự giật mi có thể làm mi thật yếu đi hoặc rụng mi.",
             "image": "",
             "featured": false
           },
           {
             "title": "Người mới nên chọn kiểu mi nào?",
-            "text": "Kiểu nhẹ và tự nhiên như Classic dễ làm quen nhất. Khi quen rồi, bạn có thể tăng dần độ dày.",
+            "text": "Kiểu nhẹ và tự nhiên như Classic dễ làm quen nhất. Khi quen rồi, bạn có thể tăng dần độ dày và dài.",
             "image": "",
             "featured": true
           },
           {
             "title": "Chọn kiểu mi theo dáng mắt",
-            "text": "Mi dài dần về đuôi thường làm mắt trông dài hơn, mi đều thì gọn và nhẹ. Thợ sẽ nhìn trực tiếp để gợi ý kiểu hợp nhất.",
-            "image": "",
+            "text": "Mi dài dần về đuôi thường làm mắt trông dài hơn, mi đều thì gọn và nhẹ hoặc to tròn tùy theo dáng mắt. Thợ sẽ nhìn trực tiếp để gợi ý kiểu hợp nhất.",
+            "image": "/images/uploads/img_9581.jpg",
             "featured": true
           },
           {
             "title": "Cần chuẩn bị gì trước khi nối mi?",
             "text": "Đến với mắt sạch, không trang điểm mắt. Hãy báo trước nếu bạn đang đau mắt, hay bị dị ứng keo hoặc mỹ phẩm.",
-            "image": "",
+            "image": "/images/uploads/img_9587.jpg",
             "featured": false
           },
           {
             "title": "Lưu ý khi lần đầu nối mi",
-            "text": "Buổi làm thường mất khoảng 1–2 tiếng, bạn nhắm mắt thả lỏng. Nếu thấy cộm, cay hoặc khó chịu, hãy nói ngay với thợ.",
+            "text": "Buổi làm thường mất khoảng 1–2 tiếng, sẽ có cảm giác hơi cộm hoặc ngứa đấy là hiện tượng bình thường, đừng dụi mắt hãy nói với thợ.\n",
             "image": "",
             "featured": true
           },
           {
             "title": "Bao lâu nên dặm mi một lần?",
-            "text": "Thường khoảng 2–3 tuần một lần, tùy tốc độ rụng của mi thật và cách bạn chăm sóc.",
+            "text": "Thường khoảng 10 ngày đổ lại, tùy tốc độ rụng của mi thật và cách bạn chăm sóc.",
             "image": "",
             "featured": false
           }
@@ -168,10 +168,10 @@
   },
   "footer": {
     "tagline": "Beauty in every detail.",
-    "copy": "© NHANF eyelash"
+    "copy": "© NHANF eyelash design"
   },
   "meta": {
     "title": "NHANF eyelash – Nối mi đẹp, nối mi tự nhiên",
-    "description": "NHANF eyelash: nối mi đẹp, nối mi tự nhiên, Classic, Volume, thiết kế theo dáng mắt. Tư vấn chăm sóc mi và đặt lịch nhanh qua điện thoại hoặc Facebook."
+    "description": "NHANF eyelash: nối mi đẹp, nối mi tự nhiên, Classic, Thiết kế, Douyin theo dáng mắt. Tư vấn chăm sóc mi và đặt lịch nhanh qua điện thoại hoặc Facebook."
   }
 }
