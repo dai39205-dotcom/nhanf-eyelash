@@ -81,6 +81,11 @@
       "ratio": "tall",
       "image": "/images/uploads/img_9609.jpg",
       "type": "Các mẫu phù hợp với mắt"
+    },
+    {
+      "ratio": "sq",
+      "type": "Douyin",
+      "image": "/images/uploads/img_9339.jpg"
     }
   ],
   "reviews": []
